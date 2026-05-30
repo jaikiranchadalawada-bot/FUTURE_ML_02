@@ -1,0 +1,25 @@
+ticket,category,priority
+Internet not working,Technical,High
+Network issue in office,Technical,High
+Website loading slow,Technical,Medium
+Application crashes frequently,Technical,High
+Server downtime reported,Technical,High
+Unable to connect VPN,Technical,Medium
+Software installation issue,Technical,Medium
+System freezing repeatedly,Technical,High
+Password reset required,Account,Medium
+Unable to login,Account,High
+Account locked,Account,High
+Change email address,Account,Low
+Update profile information,Account,Low
+Forgot username,Account,Medium
+Unable to verify account,Account,Medium
+Two factor authentication issue,Account,High
+Payment failed,Billing,High
+Refund request,Billing,Medium
+Need invoice copy,Billing,Low
+Subscription cancellation,Billing,Medium
+Billing amount incorrect,Billing,High
+Duplicate payment charged,Billing,High
+Request payment receipt,Billing,Low
+Credit card update issue,Billing,Medium
